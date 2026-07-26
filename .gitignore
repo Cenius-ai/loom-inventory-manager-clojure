@@ -1,0 +1,9 @@
+.env
+node_modules/
+resources/public/js/
+resources/public/css/tailwind.css
+.cpcache/
+target/
+loom.db
+*.log
+.DS_Store
