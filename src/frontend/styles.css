@@ -1,0 +1,116 @@
+/* Fraunces (heading) — self-hosted woff2 */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/fraunces-400.ttf') format('woff2');
+}
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/fraunces-600.ttf') format('woff2');
+}
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/fraunces-700.ttf') format('woff2');
+}
+
+/* Nunito Sans (body) — self-hosted woff2 */
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/nunito-sans-400.ttf') format('woff2');
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/nunito-sans-500.ttf') format('woff2');
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/nunito-sans-700.ttf') format('woff2');
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-card:            #fdffff;
+    --color-ring:            #00b3cb;
+    --color-muted:           #e7eef0;
+    --color-accent:          #00b3cb;
+    --color-border:          #d9dfe2;
+    --color-primary:         #00b3cb;
+    --color-on-accent:       #111111;
+    --color-secondary:       #e7eef0;
+    --color-background:      #f5fbfe;
+    --color-foreground:      #0a1418;
+    --color-on-primary:      #111111;
+    --color-destructive:     #c9302d;
+    --color-on-secondary:    #0a1418;
+    --color-on-destructive:  #ffffff;
+    --color-card-foreground: #0a1418;
+    --color-muted-foreground:#5a666a;
+  }
+
+  .dark {
+    --color-card:            #11181c;
+    --color-ring:            #00b3cb;
+    --color-muted:           #1a2429;
+    --color-accent:          #00b3cb;
+    --color-border:          #2a363d;
+    --color-primary:         #00b3cb;
+    --color-on-accent:       #0a1418;
+    --color-secondary:       #1a2429;
+    --color-background:      #0a1418;
+    --color-foreground:      #e8f0f4;
+    --color-on-primary:      #0a1418;
+    --color-destructive:     #e05554;
+    --color-on-secondary:    #e8f0f4;
+    --color-on-destructive:  #ffffff;
+    --color-card-foreground: #e8f0f4;
+    --color-muted-foreground:#8a969a;
+  }
+
+  html {
+    font-family: 'Nunito Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Fraunces', serif;
+  }
+
+  .highlight-slab {
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    background: linear-gradient(180deg, transparent 60%, var(--color-accent) 60%);
+    padding: 0 4px;
+  }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--color-muted); }
+  ::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 3px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
