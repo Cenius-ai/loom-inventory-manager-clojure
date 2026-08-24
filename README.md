@@ -1,6 +1,7 @@
 # Loom Inventory Manager — production-ready Clojure monitoring dashboard starter
 
-**Loom Inventory Manager** is a free, open-source monitoring dashboard built with Clojure. A web-based retail inventory and warehouse management system built with Clojure (Ring/Reitit) and ClojureScript (Reagent/re-frame). Run it locally, deploy it as a self-hosted monitoring dashboard, or [remix it on cenius.ai](https://cenius.ai/marketplace/p/loom-inventory-manager?ref=gh&utm_campaign=loom-inventory-manager-clojure) to make it your own — the whole application (code, design, seeded demo data) ships in this repository under the Apache-2.0 license.
+If you want a self-hosted monitoring dashboard without the vendor lock-in, **Loom Inventory Manager** is ready to run. Built with Clojure and Apache-2.0-licensed, Loom Inventory Manager ships complete — one clone, one install command. A web-based retail inventory and warehouse management system built with Clojure (Ring/Reitit) and ClojureScript (Reagent/re-frame). [Open Loom Inventory Manager on cenius.ai](https://cenius.ai/marketplace/p/loom-inventory-manager?ref=gh&utm_campaign=loom-inventory-manager-clojure) to customise it without touching a line of Loom Inventory Manager code.
+
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) ![Stack](https://img.shields.io/badge/Stack-Clojure-3b82f6) [![Built with cenius.ai](https://img.shields.io/badge/Built%20with-cenius.ai-8b5cf6)](https://cenius.ai)
 
@@ -16,7 +17,7 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 
 ![Loom Inventory Manager demo — monitoring dashboard built with Clojure](.github/media/hero_flagship.gif)
 
-▶ **[Watch the full demo video](https://cenius.ai/marketplace/p/loom-inventory-manager?ref=gh&utm_campaign=loom-inventory-manager-clojure)** — the complete walkthrough, playing on the project's cenius.ai page · [MP4 file](.github/media/demo.mp4)
+📽 **[Watch the walkthrough](https://cenius.ai/marketplace/p/loom-inventory-manager?ref=gh&utm_campaign=loom-inventory-manager-clojure)** — plays on cenius.ai · [MP4 file](.github/media/demo.mp4)
 
 ## Screenshots
 
@@ -38,6 +39,10 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 ```
 
 See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
+
+## Architecture
+
+Dependency management and data seeding are both handled by `./install.sh` — run it once, then start the server. The Clojure codebase (32 files) is self-contained — no external services needed to evaluate it. Top-level layout: `resources/`, `src/`. Installation walkthrough: [`INSTALL.md`](INSTALL.md).
 
 ## Usage guide
 
@@ -67,19 +72,11 @@ If you prefer to interact programmatically (or inspect the backend), the followi
 
 _Full guide: [`USAGE.md`](USAGE.md)_
 
-## Architecture
-
-Clojure application, delivered as a complete, runnable project (32 files). Top-level layout: `resources/`, `src/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
-
 ## FAQ
 
 ### What does it take to self-host Loom Inventory Manager?
 
 `git clone` + `./install.sh` gets you a running instance — the install script provisions dependencies and demo data. Full steps live in [`INSTALL.md`](INSTALL.md); nothing external is needed to try it.
-
-### What powers Loom Inventory Manager under the hood?
-
-Loom Inventory Manager is a Clojure application — and this repository holds the complete, runnable source, not a stripped-down sample. Highlights include inventory Dashboard.
 
 ### Is Loom Inventory Manager free for commercial use?
 
@@ -89,9 +86,13 @@ Yes. The code is Apache-2.0-licensed — use it, modify it, and ship it commerci
 
 Absolutely. [Open it on cenius.ai](https://cenius.ai/marketplace/p/loom-inventory-manager?ref=gh&utm_campaign=loom-inventory-manager-clojure) and remix it there — platform modifications come with full rebrand and relicense rights over your derivative, so the result is entirely yours.
 
-### Is there a no-code way to modify Loom Inventory Manager?
+### Is Loom Inventory Manager editable without a developer?
 
 Describe what you want changed on [cenius.ai](https://cenius.ai/marketplace/p/loom-inventory-manager?ref=gh&utm_campaign=loom-inventory-manager-clojure) — no code editing needed; the platform produces a fresh build you can download and deploy.
+
+### How is Loom Inventory Manager built technically?
+
+Powered by Clojure. This repo is the real thing — full source, seed data, and all — ready to clone and start up. Highlights include inventory Dashboard.
 
 ## License & rebranding
 
