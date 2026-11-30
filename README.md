@@ -42,7 +42,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-Dependency management and data seeding are both handled by `./install.sh` — run it once, then start the server. The Clojure codebase (32 files) is self-contained — no external services needed to evaluate it. Top-level layout: `resources/`, `src/`. Installation walkthrough: [`INSTALL.md`](INSTALL.md).
+Dependency management and data seeding are both handled by `./install.sh` — run it once, then start the server. The Clojure codebase (24 files) is self-contained — no external services needed to evaluate it. Top-level layout: `resources/`, `src/`. Installation walkthrough: [`INSTALL.md`](INSTALL.md).
 
 ## Usage guide
 
